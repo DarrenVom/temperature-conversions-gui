@@ -1,3 +1,0 @@
-/Users/darrensamora/Documents/School/Computer Science C++/GUI Conversion Project/GUI Conversion Project/build/CMakeFiles/MyWxApp.dir
-/Users/darrensamora/Documents/School/Computer Science C++/GUI Conversion Project/GUI Conversion Project/build/CMakeFiles/edit_cache.dir
-/Users/darrensamora/Documents/School/Computer Science C++/GUI Conversion Project/GUI Conversion Project/build/CMakeFiles/rebuild_cache.dir
